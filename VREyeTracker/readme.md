@@ -4,6 +4,8 @@ These Unity C# scripts visualize 3D gaze rays produced by the external Python ey
 
 To help support this software and other open-source projects, please consider subscribing to my [YouTube channel](https://www.youtube.com/@jeoresearch) or [joining for $1 per month](https://www.youtube.com/@jeoresearch/join).
 
+If you need an infrared eye camera, you can use the JEOresearch V01 camera here: https://link.amazon/B05buN2nZ
+
 Demo video: https://youtu.be/h2hPR8Mx6Ho.
 
 ## Available Scripts
