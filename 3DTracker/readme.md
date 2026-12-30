@@ -2,9 +2,8 @@ This project provides a real-time 3D eye tracking system using a near-eye infrar
 
 Use Orlosky3DEyeTracker.py for single-eye tracking or Orlosky3DEyeTrackerStereo.py for simultaneous left- and right-eye tracking. The optional gl_sphere.py module provides a render of the 3D sphere. In the GUI that runs with the application, you’ll be prompted to select a camera stream or video file. The main display shows the detected pupil and 3D origin and direction vector. If gl_sphere is available, a 3D model will be rendered in a separate OpenGL window. A video with DIY tracking glasses and sample output can be found here: https://youtu.be/zuoOvywtwtA
 
-An inexpensive eye tracking camera and extension cables for testing can be found here: 
-- GC0308 Eye Tracking Camera ($17): https://amzn.to/41x8p2W
-- USB extension cables ($10): https://amzn.to/43SznVl
+An inexpensive IR eye tracking camera can be found here: 
+- JEOresearch V01 camera: https://link.amazon/B05buN2nZ
 
 To help support this software and other open-source projects, please consider subscribing to my YouTube channel: https://www.youtube.com/@jeoresearch, or joining for $1 per month: https://www.youtube.com/@jeoresearch/join. 
 
